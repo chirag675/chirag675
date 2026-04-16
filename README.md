@@ -1,5 +1,19 @@
 # 💫 About Me:
-I’m a Software Engineering student specializing in Machine Learning, with a strong focus on building real-world AI systems that are scalable, efficient, and reliable. I enjoy working at the intersection of data, algorithms, and intelligent systems—turning complex problems into practical solutions.<br><br>My experience includes developing end-to-end AI pipelines such as Retrieval-Augmented Generation (RAG) systems, computer vision models, and predictive machine learning solutions. I’ve worked with tools like Python, TensorFlow, LangChain, and Hugging Face to design systems that improve accuracy, reduce latency, and minimize hallucinations in AI outputs.<br><br>I have a solid foundation in data structures, algorithms, and databases, which helps me build high-performance applications. I’m particularly interested in applied AI—where models don’t just exist, but actually solve meaningful problems.<br><br>Currently, I’m exploring advanced LLM architectures, optimizing retrieval systems, and improving model reliability in production environments.<br><br>🧠 Quick Variations (for your prompts)<br><br>🔭 I’m currently working on<br>Building AI systems like RAG-based policy intelligence tools and real-time ML applications.<br><br>👯 I’m looking to collaborate on<br>AI/ML projects, especially involving LLMs, NLP, or computer vision.<br><br>🤝 I’m looking for help with<br>Scaling AI systems, improving model performance, and production deployment.<br><br>🌱 I’m currently learning<br>Advanced LLM architectures, vector databases, and system optimization techniques.<br><br>💬 Ask me about<br>Machine Learning, RAG, LangChain, Computer Vision, or AI project building.<br><br>⚡ Fun fact<br>I’ve built AI systems that reduce hallucinations and deliver answers in under a second.
+Hi, I'm Chirag 👋
+
+I'm a Software Engineering student specializing in Machine Learning, focused on building scalable and reliable AI systems. I work on end-to-end solutions involving LLMs, RAG pipelines, computer vision, and predictive ML.
+
+I’ve developed projects like ARIRAS—an AI-based regulatory intelligence system for policy analysis and compliance scoring—along with RAG-driven QA systems and real-time deep learning applications. My focus is on improving accuracy, reducing latency, and minimizing hallucinations in AI outputs.
+
+Strong in data structures, algorithms, and databases, I aim to build AI systems that are not just functional, but production-ready and impactful.
+
+Currently exploring advanced LLM architectures, vector databases, and system optimization.
+
+🔭 Working on: RAG-based AI systems & real-world ML applications  
+👯 Open to collaborate on: LLMs, NLP, Computer Vision  
+🌱 Learning: Advanced LLMs, retrieval optimization, scalable deployment  
+💬 Ask me about: ML, RAG, LangChain, AI systems  
+⚡ Fun fact: I build AI systems that answer with context—not guesses
 
 
 ## 🌐 Socials:
