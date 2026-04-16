@@ -16,6 +16,7 @@ Currently exploring advanced LLM architectures, vector databases, and system opt
 ⚡ Fun fact: I build AI systems that answer with context—not guesses
 
 
+
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_chxrxg_._) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/chiragverma565) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:chiragvema565@gmail.com) 
 
